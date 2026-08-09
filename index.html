@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=syne:700,800|dm-sans:400,500,600" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: #060d1f;
+    font-family: 'DM Sans', sans-serif;
+    padding: 24px 20px;
+    min-height: unset;
+  }
+  .card {
+    width: 100%;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+  }
+  .top-line {
+    height: 3px;
+    background: linear-gradient(to right, #059669, #34D399);
+    border-radius: 2px;
+    margin-bottom: 20px;
+    flex-shrink: 0;
+  }
+  .icon { font-size: 26px; margin-bottom: 12px; flex-shrink: 0; }
+  .title {
+    font-family: 'Syne', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 10px;
+    line-height: 1.2;
+    flex-shrink: 0;
+  }
+  .desc {
+    font-size: 11.5px;
+    color: rgba(255,255,255,0.45);
+    line-height: 1.6;
+    flex-grow: 1;
+  }
+  .links {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    flex-shrink: 0;
+    margin-top: 16px;
+  }
+  .links a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11.5px;
+    font-weight: 500;
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    padding: 7px 12px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.08);
+    transition: all 0.2s ease;
+  }
+  .links a:hover {
+    background: rgba(5,150,105,0.15);
+    border-color: rgba(52,211,153,0.3);
+    color: #34D399;
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="top-line"></div>
+  <div class="icon">📬</div>
+  <div class="title">Let's Connect</div>
+  <div class="desc">Open to remote CRM, RevOps &amp; CX roles globally</div>
+  <div class="links">
+    <a href="https://mail.google.com/mail/?view=cm&to=fourniermaxime1@gmail.com" target="_blank">📩 Email me</a>
+    <a href="https://wa.me/5585998591161" target="_blank">💬 WhatsApp me</a>
+    <a href="http://www.linkedin.com/in/maxime-fournier-87a830233" target="_blank">💼 LinkedIn</a>
+  </div>
+</div>
+</body>
+</html>
